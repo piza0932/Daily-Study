@@ -1,0 +1,301 @@
+import type { LessonSeed } from "../types";
+
+export const grade4Lessons: LessonSeed[] = [
+  {
+    id: "g4-chinese-guanchao",
+    grade: 4,
+    subject: "chinese",
+    unit: "第一单元",
+    title: "《观潮》——把潮水写活",
+    textbook: "人教版语文四年级上册",
+    estimatedMinutes: 25,
+    knowledge: {
+      summary:
+        "抓住潮来前、潮来时、潮头过后的变化，用动静结合和比喻写出钱塘江大潮的气势。",
+      points: [
+        "理清时间顺序：潮来之前 → 潮来之时 → 潮头过后。",
+        "关注描写声音、形态、颜色变化的关键词（如“闷雷滚动”“白浪翻滚”）。",
+        "比喻句作用：把陌生景象变具体，突出气势与速度。",
+        "积累本课四字词语，并能口头造句。",
+      ],
+      parentTips: [
+        "先让孩子闭眼听你读“潮来时”一段，再问：你仿佛看到了什么、听到了什么？",
+        "辅导时不要急着对答案，先让孩子用自己的话复述潮水变化。",
+        "可一起看钱塘江大潮短视频，对照课文找对应句子。",
+      ],
+    },
+    exercises: [
+      {
+        id: "g4c1-1",
+        type: "choice",
+        prompt: "《观潮》主要是按什么顺序写的？",
+        options: ["地点变换", "潮来前中后的时间顺序", "人物心情", "从远到近的空间顺序"],
+        answer: "潮来前中后的时间顺序",
+        explanation: "课文按潮来之前、潮来之时、潮头过后展开，时间线索最清晰。",
+      },
+      {
+        id: "g4c1-2",
+        type: "fill",
+        prompt: "把句子补全：浪潮越来越近，犹如______，奔腾西去。",
+        answer: "千万匹白色战马齐头并进",
+        explanation: "原文用战马齐头并进的比喻，突出潮头又白又急、气势磅礴。",
+      },
+      {
+        id: "g4c1-3",
+        type: "judge",
+        prompt: "“人山人海”只是写人多，和潮水无关，可以不重视。",
+        answer: false,
+        explanation: "写观潮人多，侧面烘托大潮吸引力强，也是侧面描写。",
+      },
+    ],
+  },
+  {
+    id: "g4-chinese-pan-gu",
+    grade: 4,
+    subject: "chinese",
+    unit: "第四单元",
+    title: "神话故事：盘古开天地",
+    textbook: "人教版语文四年级上册",
+    estimatedMinutes: 20,
+    knowledge: {
+      summary:
+        "了解神话想象大胆、情节神奇的特点，感受盘古献身精神，学习抓住关键词概括主要内容。",
+      points: [
+        "神话特点：想象奇特、人物超凡、解释自然现象。",
+        "故事脉络：混沌世界 → 开天辟地 → 身躯化万物。",
+        "关键词概括法：谁 + 做了什么 + 结果如何。",
+        "体会“献出生命、化生万物”所表达的奉献精神。",
+      ],
+      parentTips: [
+        "让孩子用三句话讲完故事，练概括能力。",
+        "问一句开放题：如果没有盘古，你会怎么想象天地的形成？",
+        "比较其他神话（女娲补天），找共同点：想象 + 解释世界。",
+      ],
+    },
+    exercises: [
+      {
+        id: "g4c2-1",
+        type: "choice",
+        prompt: "盘古倒下后，他的身躯变成了什么？",
+        options: ["只变成了日月", "只变成了山川", "化成了世间万物", "什么也没变"],
+        answer: "化成了世间万物",
+        explanation: "课文写盘古身躯化生为风云、日月、山川、草木等万物。",
+      },
+      {
+        id: "g4c2-2",
+        type: "fill",
+        prompt: "神话故事最突出的特点是______。",
+        answer: "想象奇特",
+        explanation: "神话靠大胆想象解释世界，人物能力超常。",
+      },
+      {
+        id: "g4c2-3",
+        type: "judge",
+        prompt: "读神话只要记住情节就够了，不用体会人物精神。",
+        answer: false,
+        explanation: "情节之外，还要感受人物品质，如盘古的奉献。",
+      },
+    ],
+  },
+  {
+    id: "g4-math-big-numbers",
+    grade: 4,
+    subject: "math",
+    unit: "第一单元",
+    title: "大数的认识：读写与改写",
+    textbook: "人教版数学四年级上册",
+    estimatedMinutes: 30,
+    knowledge: {
+      summary:
+        "掌握万级、个级计数单位，会正确读写亿以内的数，并能用“万”作单位改写。",
+      points: [
+        "每四位一级：个级、万级；从右往左每三位加一个分节号更易读。",
+        "读数：从高位读起，每级末尾的 0 不读，其他数位连续几个 0 只读一个零。",
+        "写数：先写万级再写个级，哪一位上一个单位也没有就写 0 占位。",
+        "改写：末尾有几个 0，就去掉几个 0，并写上“万”。",
+      ],
+      parentTips: [
+        "用人民币或人口数据举例，让抽象大数有生活感。",
+        "孩子读错时，先让他圈出万级和个级再重读。",
+        "改写题务必核对：去掉的 0 的个数是否等于“万”代表的四个 0。",
+      ],
+    },
+    exercises: [
+      {
+        id: "g4m1-1",
+        type: "choice",
+        prompt: "10 个一万是？",
+        options: ["十万", "百万", "千万", "一亿"],
+        answer: "十万",
+        explanation: "相邻计数单位之间的进率是 10，10 个一万是十万。",
+      },
+      {
+        id: "g4m1-2",
+        type: "fill",
+        prompt: "把 3050000 改写成以万作单位的数：______万。",
+        answer: "305",
+        explanation: "末尾去掉 4 个 0，写作 305 万。",
+      },
+      {
+        id: "g4m1-3",
+        type: "judge",
+        prompt: "读数时，每一级末尾的 0 都要读出来。",
+        answer: false,
+        explanation: "每级末尾的 0 不读；其他数位上连续的 0 只读一个零。",
+      },
+    ],
+  },
+  {
+    id: "g4-math-angle",
+    grade: 4,
+    subject: "math",
+    unit: "第二单元",
+    title: "角的度量：量角与画角",
+    textbook: "人教版数学四年级上册",
+    estimatedMinutes: 25,
+    knowledge: {
+      summary:
+        "认识量角器结构，掌握“两重合一看数”的量角方法，能按指定度数画角。",
+      points: [
+        "角的大小看开口，与边的长短无关。",
+        "量角三步：中心对顶点；0° 刻度线对一边；看另一边所指刻度。",
+        "内外圈刻度：从哪边开始量，就读哪圈刻度。",
+        "画角：先画一条边，用量角器定点，再连接顶点。",
+      ],
+      parentTips: [
+        "准备真实量角器，让孩子动手量家里物品的角。",
+        "孩子读错内外圈时，问他：这条边对着哪边的 0°？",
+        "强调“角的大小与边长无关”，可画同度数长短边对比。",
+      ],
+    },
+    exercises: [
+      {
+        id: "g4m2-1",
+        type: "choice",
+        prompt: "一个角的两边画得很长，它的度数会？",
+        options: ["变大", "变小", "不变", "无法确定"],
+        answer: "不变",
+        explanation: "角的大小由两边张开程度决定，与边的长短无关。",
+      },
+      {
+        id: "g4m2-2",
+        type: "fill",
+        prompt: "直角是______度，平角是______度。（用逗号分隔）",
+        answer: "90,180",
+        explanation: "直角 90°，平角 180°，周角 360°。",
+      },
+      {
+        id: "g4m2-3",
+        type: "judge",
+        prompt: "用量角器量角时，必须把 0° 刻度线与角的一边重合。",
+        answer: true,
+        explanation: "两重合（中心对顶点、0° 线对一边）是正确量角的关键。",
+      },
+    ],
+  },
+  {
+    id: "g4-english-unit1",
+    grade: 4,
+    subject: "english",
+    unit: "Unit 1",
+    title: "School Things —— 学习用品对话",
+    textbook: "湘少版英语四年级上册",
+    estimatedMinutes: 20,
+    knowledge: {
+      summary:
+        "掌握常见学习用品单词，能用 This is… / Is this…? 进行确认与问答。",
+      points: [
+        "核心单词：pencil, pen, ruler, eraser, book, bag, crayon。",
+        "句型：This is my pencil. / Is this your ruler? Yes, it is. / No, it isn’t.",
+        "物主代词：my / your 要和名词搭配使用。",
+        "发音提醒：eraser 重音在第二音节；ruler 中的 /uː/。",
+      ],
+      parentTips: [
+        "把真实文具摆上桌，指物提问，比单纯背单词更有效。",
+        "鼓励孩子完整回答 Yes, it is. / No, it isn’t.，不要只说 Yes/No。",
+        "每天晚饭前花 3 分钟做“听音指物”小游戏。",
+      ],
+    },
+    exercises: [
+      {
+        id: "g4e1-1",
+        type: "choice",
+        prompt: "“这是你的尺子吗？”英文怎么说？",
+        options: [
+          "Is this your ruler?",
+          "Are this your ruler?",
+          "This is your ruler?",
+          "Is these your ruler?",
+        ],
+        answer: "Is this your ruler?",
+        explanation: "单数物品用 Is this…?，物主代词 your 放在名词前。",
+      },
+      {
+        id: "g4e1-2",
+        type: "fill",
+        prompt: "补全：This is ______ pencil.（我的）",
+        answer: "my",
+        explanation: "my 表示“我的”，修饰名词 pencil。",
+      },
+      {
+        id: "g4e1-3",
+        type: "judge",
+        prompt: "回答 Is this your bag? 可以说：Yes, it is.",
+        answer: true,
+        explanation: "一般疑问句用 Yes, it is. / No, it isn’t. 回答。",
+      },
+    ],
+  },
+  {
+    id: "g4-english-unit3",
+    grade: 4,
+    subject: "english",
+    unit: "Unit 3",
+    title: "Numbers & Ages —— 数字与年龄",
+    textbook: "湘少版英语四年级上册",
+    estimatedMinutes: 20,
+    knowledge: {
+      summary: "巩固 1–20 数字，能询问并回答年龄：How old are you? I’m … years old.",
+      points: [
+        "数字 13–19 多以 -teen 结尾；20 是 twenty。",
+        "问年龄：How old are you?",
+        "答年龄：I’m nine years old. / I’m nine.",
+        "注意：year 有复数时加 s：years old。",
+      ],
+      parentTips: [
+        "用家里日历或扑克牌练数字认读。",
+        "和孩子互相问年龄、玩具“年龄”，增加趣味。",
+        "纠正 I’m nine year old 这类漏 s 的小错误。",
+      ],
+    },
+    exercises: [
+      {
+        id: "g4e2-1",
+        type: "choice",
+        prompt: "How old are you? 的正确回答是：",
+        options: [
+          "I’m fine, thank you.",
+          "I’m ten years old.",
+          "I’m in Class 2.",
+          "I’m a student.",
+        ],
+        answer: "I’m ten years old.",
+        explanation: "How old 问年龄，回答 I’m … years old.",
+      },
+      {
+        id: "g4e2-2",
+        type: "fill",
+        prompt: "十五的英文是______。",
+        answer: "fifteen",
+        explanation: "15 = fifteen（注意 f 和 ee 的拼写）。",
+      },
+      {
+        id: "g4e2-3",
+        type: "judge",
+        prompt: "可以说：I’m eight year old.",
+        answer: false,
+        explanation: "year 在 years old 中要用复数：years。",
+      },
+    ],
+  },
+];
