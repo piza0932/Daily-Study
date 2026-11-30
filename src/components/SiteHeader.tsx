@@ -13,6 +13,7 @@ export function SiteHeader() {
         </Link>
         <nav className="nav-links" aria-label="主导航">
           <Link href="/">模型总览</Link>
+          <Link href="/knowledge">知识点</Link>
           <Link href="/grade/4/math">四年级</Link>
           <Link href="/grade/5/math">五年级</Link>
           <Link href="/grade/6/math">六年级</Link>
